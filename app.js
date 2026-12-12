@@ -7,7 +7,7 @@ document.getElementById("close-modal").addEventListener("click",closeModal);
 modal.addEventListener("click",e=>{if(e.target===modal)closeModal();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
 document.getElementById("menu").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
-document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent=new Date().getFullYear();document.getElementById("menu").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
 document.getElementById("copy-code").addEventListener("click",async()=>{const text=document.querySelector(".code-card code").innerText;try{await navigator.clipboard.writeText(text);document.getElementById("copy-code").textContent="COPIED";setTimeout(()=>document.getElementById("copy-code").textContent="COPY",1600);}catch{document.getElementById("copy-code").textContent="SELECT CODE";}});
 document.getElementById("apply-form").addEventListener("submit",async e=>{
  e.preventDefault();const form=e.currentTarget;const status=document.getElementById("form-status");const data=Object.fromEntries(new FormData(form).entries());
